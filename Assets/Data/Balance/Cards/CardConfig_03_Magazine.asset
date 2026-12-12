@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11bc95dcf4ff3549a8532afb19195d4, type: 3}
+  m_Name: CardConfig_03_Magazine
+  m_EditorClassIdentifier: Assembly-CSharp::OnlyTheNow.CardConfig
+  id: magazine
+  title: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+  description: "+2 \u043F\u0430\u0442\u0440\u043E\u043D\u0430 \u0432 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0435"
+  descriptionAtMaxStacks: 
+  icon: {fileID: 0}
+  effectType: 2
+  valuePerStack: 2
+  spreadPerStack: 0
+  orbSpeedPerStack: 0
+  maxStacks: 4
+  specialAtMaxStacks: 0

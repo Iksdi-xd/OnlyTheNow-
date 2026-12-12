@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11bc95dcf4ff3549a8532afb19195d4, type: 3}
+  m_Name: CardConfig_10_ParryRecovery
+  m_EditorClassIdentifier: Assembly-CSharp::OnlyTheNow.CardConfig
+  id: parry_recovery
+  title: "\u041E\u0442\u043A\u0430\u0442 \u043F\u0430\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F"
+  description: "\u221215% \u043A \u043E\u0442\u043A\u0430\u0442\u0443 \u043F\u0430\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F"
+  descriptionAtMaxStacks: 
+  icon: {fileID: 0}
+  effectType: 9
+  valuePerStack: 0.15
+  spreadPerStack: 0
+  orbSpeedPerStack: 0
+  maxStacks: 3
+  specialAtMaxStacks: 0

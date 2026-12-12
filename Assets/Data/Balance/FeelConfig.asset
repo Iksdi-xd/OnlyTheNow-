@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97bbf1d75e4083848806c85d8f7f90f1, type: 3}
+  m_Name: FeelConfig
+  m_EditorClassIdentifier: Assembly-CSharp::OnlyTheNow.FeelConfig
+  shakeDuration: 0.15
+  shakeMagnitude: 0.15
+  parryShakeMagnitude: 0.1
+  hitFlashTime: 0.08
+  playerHitColor: {r: 1, g: 0.2627451, b: 0.34117648, a: 1}
+  deathPopTime: 0.15
+  deathPopScale: 1.2
+  fadeTime: 0.3
+  damagePopupLifetime: 0.6
+  parryFlashTime: 0.12
+  parrySuccessColor: {r: 0.44313726, g: 0.9647059, b: 0.93333334, a: 0.54901963}
+  parryFailColor: {r: 0.9843137, g: 0.47058824, b: 0.31764707, a: 0.4}
+  muzzleFlashTime: 0.05
+  orbTrailTime: 0.2
+  sfxVolume: 0.3
+  shotVolume: 0.36
+  reloadVolume: 0.48
+  hitVolume: 0.5
+  enemyHitVolume: 0.2
+  deathVolume: 0.35
+  parrySuccessVolume: 0.38
+  parryFailVolume: 0.32
+  levelUpVolume: 0.37
+  cardPickVolume: 0.38
+  doorVolume: 0.42
+  winVolume: 0.65
+  loseVolume: 0.65

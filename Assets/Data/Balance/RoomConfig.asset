@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e14c938bd84c5f84099472cbe12b8621, type: 3}
+  m_Name: RoomConfig
+  m_EditorClassIdentifier: Assembly-CSharp::OnlyTheNow.RoomConfig
+  roomCountMin: 10
+  roomCountMax: 12
+  arenaSize: 36
+  cameraOrthoSize: 9.5
+  cameraWallMargin: 2
+  cameraFollowSmoothTime: 0.16
+  wallThickness: 0.7
+  doorOpenDelay: 1
+  doorOffsetAlongWall: 0
+  decorSets: []
+  victoryDelay: 0.5

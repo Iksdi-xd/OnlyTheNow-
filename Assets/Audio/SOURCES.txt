@@ -1,0 +1,21 @@
+Sound effects by Kenney, released under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+https://kenney.nl/assets/sci-fi-sounds
+shot.ogg <- laserSmall_000.ogg
+enemy_death.ogg <- explosionCrunch_000.ogg
+door_open.ogg <- doorOpen_000.ogg
+
+https://kenney.nl/assets/impact-sounds
+reload_start.ogg <- impactTin_medium_001.ogg
+reload_end.ogg <- impactMetal_light_004.ogg
+player_hit.ogg <- impactPunch_heavy_002.ogg
+enemy_hit.ogg <- impactSoft_medium_000.ogg
+parry_success.ogg <- impactBell_heavy_004.ogg
+
+https://kenney.nl/assets/interface-sounds
+parry_fail.ogg <- error_001.ogg
+level_up.ogg <- maximize_004.ogg
+card_pick.ogg <- select_008.ogg
+victory.ogg <- confirmation_004.ogg
+defeat.ogg <- minimize_005.ogg

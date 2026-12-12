@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11bc95dcf4ff3549a8532afb19195d4, type: 3}
+  m_Name: CardConfig_05_Pierce
+  m_EditorClassIdentifier: Assembly-CSharp::OnlyTheNow.CardConfig
+  id: pierce
+  title: "\u041F\u0440\u043E\u0431\u0438\u0442\u0438\u0435"
+  description: "\u041F\u0443\u043B\u044F \u043F\u0440\u043E\u0431\u0438\u0432\u0430\u0435\u0442 \u0435\u0449\u0451 \u043E\u0434\u043D\u043E\u0433\u043E \u0432\u0440\u0430\u0433\u0430"
+  descriptionAtMaxStacks: 
+  icon: {fileID: 0}
+  effectType: 4
+  valuePerStack: 1
+  spreadPerStack: 0
+  orbSpeedPerStack: 0
+  maxStacks: 3
+  specialAtMaxStacks: 0
